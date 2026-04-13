@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>!!! Y2K SURVIVAL HEADQUARTERS !!!</title>
+<style>
+body{background:#003300;color:#ffff00;font-family:"Arial Black",sans-serif;margin:0;padding:0}
+#hdr{background:#000;color:#f00;padding:20px;text-align:center;border-bottom:8px solid #ff0}
+h1{font-size:60px;margin:0;text-shadow:4px 4px 0 #ff0;letter-spacing:2px}
+.warn{background:#ff0;color:#000;text-align:center;font-size:22px;font-weight:bold;padding:10px;border-top:4px solid #f00;border-bottom:4px solid #f00}
+.col{max-width:780px;margin:20px auto;background:#000;border:4px solid #ff0;padding:20px}
+h2{color:#0f0;border-bottom:2px solid #0f0}
+.checklist{background:#001a00;padding:15px;font-family:"Courier New",monospace;color:#0f0;font-size:14px;border:1px dashed #0f0}
+#countdown{font-size:48px;color:#f00;text-align:center;font-family:"Courier New",monospace;background:#000;padding:15px;border:3px ridge #ff0}
+a{color:#0ff}
+</style></head><body>
+
+<div id="hdr">
+<h1>⚠ Y2K BUNKER ⚠</h1>
+<p style="color:#fff">THE CLOCK IS TICKING. ARE YOU READY?</p>
+</div>
+
+<div class="warn">⚡ ON 01/01/2000 EVERY COMPUTER ON EARTH WILL FAIL ⚡</div>
+
+<div class="col">
+<h2>>> COUNTDOWN TO COLLAPSE <<</h2>
+<div id="countdown">calculating...</div>
+
+<h2>>> WHAT WILL HAPPEN <<</h2>
+<p>When the clock strikes midnight on December 31, 1999, every computer that uses 2-digit years will read "00" as 1900. The consequences:</p>
+<ul>
+<li>🔥 Power grids: <b>OFFLINE</b></li>
+<li>🔥 Banks: your money is GONE</li>
+<li>🔥 Planes: falling from the sky</li>
+<li>🔥 Microwaves: will explode (probably)</li>
+<li>🔥 Elevators: trapped forever</li>
+<li>🔥 Traffic lights: all green = chaos</li>
+<li>🔥 The internet: deleted</li>
+</ul>
+
+<h2>>> SURVIVAL CHECKLIST <<</h2>
+<div class="checklist">
+[X] 200 gallons of water (in barrels, not jugs)<br>
+[X] 6 months of canned goods (NO TUNA you'll regret it)<br>
+[X] generator + 50gal gasoline<br>
+[X] shortwave radio<br>
+[X] cash withdrawn from bank (do this NOW)<br>
+[X] gold coins (paper $ will be worthless)<br>
+[X] firearms + ammunition<br>
+[X] seeds (for when the canned food runs out)<br>
+[X] ham radio license<br>
+[ ] convince your dumb neighbors (good luck)
+</div>
+
+<h2>>> MY BUNKER <<</h2>
+<p>I converted my basement. 12 feet underground. concrete walls 8" thick. air filtration. 2-year food supply. my wife thinks im crazy. WE'LL SEE WHO'S CRAZY ON JANUARY 2ND.</p>
+</div>
+
+<h3 style="text-align:center;color:#ff0">~ webring ~</h3>
+<p style="text-align:center"><a id="prev" href="#">« prev</a> | <a id="rand" href="#">random</a> | <a id="next" href="#">next »</a><br><a href="index.html">home</a></p>
+<p style="text-align:center;color:#666;font-size:11px">© 1999 ~ stay vigilant ~ prepper_dan@earthlink.net</p>
+
+<script src="ring.js"></script>
+<script>
+const target = new Date('2000-01-01T00:00:00').getTime();
+setInterval(()=>{
+  const d = target - Date.now();
+  const days = Math.floor(d/86400000);
+  const h = Math.floor((d%86400000)/3600000);
+  const m = Math.floor((d%3600000)/60000);
+  const s = Math.floor((d%60000)/1000);
+  document.getElementById('countdown').textContent =
+    days < 0 ? 'IT HAPPENED. WE WERE RIGHT.' :
+    `${days}d ${h}h ${m}m ${s}s`;
+},1000);
+</script>
+</body></html>
